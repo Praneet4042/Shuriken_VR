@@ -8062,19 +8062,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3965696455179447040, guid: 9de1955285a3aee4db01dfcd016da314, type: 3}
       propertyPath: _transformFeatureConfigs._values.Array.data[0]._state
-      value: 3
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 3965696455179447040, guid: 9de1955285a3aee4db01dfcd016da314, type: 3}
       propertyPath: _transformFeatureConfigs._values.Array.data[1]._state
-      value: 3
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 3965696455179447040, guid: 9de1955285a3aee4db01dfcd016da314, type: 3}
       propertyPath: _transformFeatureConfigs._values.Array.data[0]._feature
-      value: 1
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 3965696455179447040, guid: 9de1955285a3aee4db01dfcd016da314, type: 3}
       propertyPath: _transformFeatureConfigs._values.Array.data[1]._feature
-      value: 1
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 3965696455179447044, guid: 9de1955285a3aee4db01dfcd016da314, type: 3}
       propertyPath: m_Name
